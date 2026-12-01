@@ -20,8 +20,8 @@ android {
         applicationId = "com.neerajreddy.glidepad" // permanent on Google Play
         minSdk = 28 // BluetoothHidDevice (phone-as-keyboard/mouse) was added in Android 9
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.2"
+        versionCode = 6
+        versionName = "1.3"
     }
 
     signingConfigs {
