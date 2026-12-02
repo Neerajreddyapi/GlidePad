@@ -3,7 +3,7 @@
 # Glide Pad
 
 [![Build](https://github.com/Neerajreddyapi/GlidePad/actions/workflows/build.yml/badge.svg)](https://github.com/Neerajreddyapi/GlidePad/actions/workflows/build.yml)
-[![Google Play](https://img.shields.io/badge/Google_Play-closed_testing-414141?logo=googleplay)](https://play.google.com/store/apps/details?id=com.neerajreddy.glidepad)
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-Get_it-01875f?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.neerajreddy.glidepad)
 [![Google Play downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fglidepad.vercel.app%2Fapi%2Fdownloads%3Fbadge%3Dplay&cacheSeconds=3600)](https://play.google.com/store/apps/details?id=com.neerajreddy.glidepad)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Android 9+](https://img.shields.io/badge/Android-9%2B-3DDC84)
@@ -36,7 +36,7 @@ Turn your Android phone into a Bluetooth trackpad and keyboard for your Mac, Win
 
 ## Getting started
 
-1. Install Glide Pad from [Google Play](https://play.google.com/store/apps/details?id=com.neerajreddy.glidepad). It's in closed testing now, with the public launch coming soon. Glide Pad is only distributed through Google Play; to build it yourself, see the [development setup](#development-setup).
+1. Install Glide Pad from [Google Play](https://play.google.com/store/apps/details?id=com.neerajreddy.glidepad). It's free. Glide Pad is only distributed through Google Play; to build it yourself, see the [development setup](#development-setup).
 2. Open Glide Pad, allow Bluetooth, and tap **Make phone visible**.
 3. Choose what you're connecting to, then pair either way:
    - **Find nearby devices** (best for smart TVs): put the other device in pairing mode, then pick it in the app and confirm the code.
